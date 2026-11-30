@@ -38,6 +38,8 @@ const socialLinks = [
 const quickLinks = [
   { name: "Home", href: "/" },
   { name: "Book a Stay", href: "/booking" },
+  { name: "Facilities", href: "/facilities" },
+  { name: "Experiences", href: "/experiences" },
   { name: "Guest Reviews", href: "/#reviews" },
   { name: "Gallery", href: "/#gallery" },
 ];
@@ -45,6 +47,7 @@ const quickLinks = [
 export default function Footer() {
   return (
     <footer
+      id="contact"
       className="relative w-full border-t"
       style={{
         backgroundColor: "var(--color-primary)",

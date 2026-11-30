@@ -2,6 +2,7 @@ import Intro from "@/components/Intro";
 import WhyUs from "@/components/WhyUs";
 import BookingSection from "@/components/BookingSection";
 import RoomShowcase from "@/components/RoomShowcase";
+import FacilitySummary from "@/components/FacilitySummary";
 import GallerySection from "@/components/GallerySection";
 
 export default function Home() {
@@ -61,6 +62,9 @@ export default function Home() {
 
       {/* Rooms & Villas */}
       <RoomShowcase />
+
+      {/* Facilities summary */}
+      <FacilitySummary id="facility-overview" />
 
       {/* Customer Reviews Section */}
       {/* <CustomerReviews /> */}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FloatingContact from "@/components/FloatingContact";
 import PageOffset from "@/components/PageOffset";
 import "./globals.css";
 
@@ -60,6 +61,7 @@ export default function RootLayout({
         <Header />
         <PageOffset>{children}</PageOffset>
         <Footer />
+        <FloatingContact />
       </body>
     </html>
   );

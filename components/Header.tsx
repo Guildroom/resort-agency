@@ -8,6 +8,8 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { label: "Rooms", href: "/#rooms" },
+  { label: "Facilities", href: "/facilities" },
+  { label: "Experiences", href: "/experiences" },
   { label: "About", href: "/about" },
   { label: "Gallery", href: "/#gallery" },
 ];
@@ -79,27 +81,27 @@ export default function Header() {
         </Link>
 
         <nav
-          className="flex items-center justify-end gap-3 text-[10px] uppercase tracking-[0.15em] md:gap-[25px]"
+          className="flex items-center justify-end gap-3 text-[10px] uppercase tracking-[0.15em] md:gap-3 lg:gap-[25px]"
           aria-label="Main navigation"
         >
           {navLinks.map((link) => (
             <Link
               key={link.label}
               href={link.href}
-              className="hidden transition-opacity duration-200 hover:opacity-70 md:inline"
+              className="hidden whitespace-nowrap transition-opacity duration-200 hover:opacity-70 md:inline"
             >
               {link.label}
             </Link>
           ))}
           <button
             onClick={scrollToFooter}
-            className="hidden uppercase transition-opacity duration-200 hover:opacity-70 md:inline"
+            className="hidden uppercase transition-opacity duration-200 hover:opacity-70 lg:inline"
           >
             Contact
           </button>
           <Link
             href="/booking"
-            className="inline-flex min-h-[36px] items-center justify-center border border-white px-[9px] text-[9px] font-semibold uppercase tracking-[0.16em] transition-colors duration-200 hover:bg-[#faf7f0] hover:text-[var(--color-primary)] md:min-h-[48px] md:px-6 md:py-2.5 md:text-[10px]"
+            className="inline-flex min-h-[36px] items-center justify-center whitespace-nowrap border border-white px-[9px] text-[9px] font-semibold uppercase tracking-[0.16em] transition-colors duration-200 hover:bg-[#faf7f0] hover:text-[var(--color-primary)] md:min-h-[48px] md:px-5 md:py-2.5 md:text-[10px]"
           >
             Book Your Stay
           </Link>
