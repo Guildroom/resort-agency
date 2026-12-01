@@ -78,15 +78,15 @@ export default function FacilityCardGrid({
                     className="font-semibold"
                     style={{
                       color: "var(--color-primary)",
-                      fontSize: "clamp(26px, 3vw, 37px)",
-                      lineHeight: 1.15,
+                      fontSize: "clamp(20px, 1.7vw, 26px)",
+                      lineHeight: 1.2,
                     }}
                   >
                     {facility.listName}
                   </h3>
                   <span
                     aria-hidden="true"
-                    className="text-lg transition-transform duration-200 group-hover:translate-x-1"
+                    className="text-base transition-transform duration-200 group-hover:translate-x-1"
                     style={{ color: "var(--color-walnut)" }}
                   >
                     →
