@@ -14,8 +14,8 @@ export default function FacilitiesPage() {
   return (
     <main className="relative w-full">
       <EditorialHero
-        image="/hero/BR0A9876.jpg"
-        alt="Sun loungers beside the main swimming pool at L'escapade"
+        image="/facility/Swimpool-1.webp"
+        alt="The main swimming pool framed by the timber deck and gardens"
         eyebrow="L'escapade · North Bali"
         title="Space to unwind."
         subtitle="Quiet moments, thoughtful details and the simple pleasures of Bali."

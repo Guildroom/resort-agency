@@ -82,8 +82,12 @@ export const facilities: Facility[] = [
     specs: ["20 × 7 m", "Garden view", "Timber pool deck"],
     images: [
       {
-        src: "/hero/BR0A9876.jpg",
-        alt: "Sun loungers beside the main swimming pool at L'escapade",
+        src: "/facility/Swimpool-1.webp",
+        alt: "The main swimming pool framed by the timber deck and gardens",
+      },
+      {
+        src: "/facility/swimpool-2.webp",
+        alt: "Sun loungers along the edge of the swimming pool",
       },
     ],
   },

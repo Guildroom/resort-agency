@@ -15,7 +15,9 @@ export default function FacilityGallery({
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(0);
 
-  const additionalImages = images.slice(1);
+  const additionalImages = images
+    .map((image, index) => ({ image, index }))
+    .filter(({ index }) => index !== 1);
 
   if (additionalImages.length === 0) {
     return null;
@@ -29,19 +31,19 @@ export default function FacilityGallery({
         : "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3";
 
   const openLightbox = (index: number) => {
-    setLightboxIndex(index + 1);
+    setLightboxIndex(index);
     setLightboxOpen(true);
   };
 
   return (
     <>
       <div className={gridClass}>
-        {additionalImages.map((image, index) => (
+        {additionalImages.map(({ image, index }) => (
           <button
             key={image.src}
             type="button"
             onClick={() => openLightbox(index)}
-            aria-label={`Open photo ${index + 2} of ${name}`}
+            aria-label={`Open photo ${index + 1} of ${name}`}
             className="group relative block aspect-[4/3] w-full cursor-pointer overflow-hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-bronze)] focus-visible:ring-offset-2 focus-visible:ring-offset-[var(--color-background)]"
             style={{ backgroundColor: "var(--color-border)" }}
           >
