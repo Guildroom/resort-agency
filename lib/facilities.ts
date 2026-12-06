@@ -20,51 +20,51 @@ export interface Facility {
 export const facilities: Facility[] = [
   {
     slug: "restaurant",
-    name: "The Tamarind Restaurant & Bar",
-    listName: "The Tamarind Restaurant",
+    name: "L'escapade Restaurant & Bar",
+    listName: "L'escapade Restaurant",
     jumpLabel: "Restaurant",
     category: "Dine",
     eyebrow: "01 / Dine",
     tagline: "A table among the gardens.",
     cardDescription: "Garden-view dining, from morning to evening.",
     description:
-      "A garden-view dining setting where the lush landscape forms the backdrop to every meal. From leisurely breakfasts and relaxed lunches to intimate dinners, The Tamarind offers a considered dining experience at the gentle pace of North Bali. Light bites are available between meal services.",
+      "A garden-view dining setting where the lush landscape forms the backdrop to every meal. From leisurely breakfasts and relaxed lunches to intimate dinners, L'escapade offers a considered dining experience at the gentle pace of North Bali. Light bites are available between meal services.",
     specs: ["Garden view", "Seats up to 100 guests"],
     images: [
       {
         src: "/facility/Restourant-1.png",
-        alt: "The open-air dining room at The Tamarind Restaurant & Bar",
+        alt: "The open-air dining room at L'escapade Restaurant & Bar",
       },
       {
         src: "/facility/Restouran-2.webp",
-        alt: "A breakfast table overlooking the gardens at The Tamarind",
+        alt: "A breakfast table overlooking the gardens at L'escapade",
       },
       {
         src: "/facility/Restourant-3-food.webp",
-        alt: "A freshly prepared dish at The Tamarind",
+        alt: "A freshly prepared dish at L'escapade",
       },
       {
         src: "/facility/Restourant-4.webp",
-        alt: "A garden-view table setting at The Tamarind",
+        alt: "A garden-view table setting at L'escapade",
       },
     ],
   },
   {
     slug: "bar",
-    name: "The Bar at The Tamarind",
-    listName: "The Tamarind Bar",
+    name: "The Bar at L'escapade",
+    listName: "L'escapade Bar",
     jumpLabel: "Bar",
     category: "Unwind",
     eyebrow: "02 / Unwind",
     tagline: "A drink, a moment, a view.",
     cardDescription: "Open-air refreshments beside the pool.",
     description:
-      "Set beside our main swimming pool, The Tamarind's open-air bar invites guests to linger over a refreshing drink, surrounded by the quiet beauty of the gardens. Discover our locally inspired signature creations alongside a selection of alcoholic and non-alcoholic refreshments.",
+      "Set beside our main swimming pool, L'escapade's open-air bar invites guests to linger over a refreshing drink, surrounded by the quiet beauty of the gardens. Discover our locally inspired signature creations alongside a selection of alcoholic and non-alcoholic refreshments.",
     specs: ["Open-air setting", "Poolside"],
     images: [
       {
         src: "/facility/Bar-1.png",
-        alt: "The open-air bar at The Tamarind",
+        alt: "The open-air bar at L'escapade",
       },
     ],
   },

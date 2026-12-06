@@ -7,7 +7,7 @@ import { facilities } from "@/lib/facilities";
 export const metadata: Metadata = {
   title: "Facilities - L'escapade Resort",
   description:
-    "Discover the spaces at L'escapade Resort: The Tamarind Restaurant & Bar, the swimming pool, The Spa and the Yoga Shala, all designed for a slower way of life in North Bali.",
+    "Discover the spaces at L'escapade Resort: L'escapade Restaurant & Bar, the swimming pool, The Spa and the Yoga Shala, all designed for a slower way of life in North Bali.",
 };
 
 export default function FacilitiesPage() {
