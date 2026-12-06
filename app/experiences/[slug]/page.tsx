@@ -31,6 +31,7 @@ export async function generateMetadata({
   return {
     title: `${experience.name} - L'escapade Resort`,
     description: experience.description,
+    alternates: { canonical: `/experiences/${experience.slug}` },
   };
 }
 

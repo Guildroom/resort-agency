@@ -49,12 +49,8 @@ export const metadata: Metadata = {
   title: "L'escapade Resort - Where Nature Meets Luxury",
   description: "Experience unparalleled luxury in pristine wilderness. L'escapade Resort offers world-class amenities, sustainable practices, and breathtaking mountain vistas for the ultimate escape.",
   applicationName: "L'escapade Resort",
-  alternates: {
-    canonical: "/",
-  },
   openGraph: {
     type: "website",
-    url: "/",
     siteName: "L'escapade Resort",
     title: "L'escapade Resort - Where Nature Meets Luxury",
     description: "Experience unparalleled luxury in pristine wilderness. L'escapade Resort offers world-class amenities, sustainable practices, and breathtaking mountain vistas for the ultimate escape.",

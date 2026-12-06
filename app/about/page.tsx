@@ -4,6 +4,7 @@ import { MapPin, Clock, Plane, Mountain, Waves, Palmtree } from "lucide-react";
 export const metadata = {
   title: "About L'escapade Resort - Northern Bali Sanctuary",
   description: "Discover L'escapade Resort, a secluded sanctuary nestled along Bali's serene northern coast in Buleleng, featuring ocean views, tropical gardens, and authentic island hospitality.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

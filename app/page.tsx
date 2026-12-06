@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Intro from "@/components/Intro";
 import WhyUs from "@/components/WhyUs";
 import BookingSection from "@/components/BookingSection";
@@ -5,6 +6,10 @@ import RoomShowcase from "@/components/RoomShowcase";
 import FacilitySummary from "@/components/FacilitySummary";
 import ExperienceSplit from "@/components/ExperienceSplit";
 import GallerySection from "@/components/GallerySection";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
   return (

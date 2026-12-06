@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   title: "Experiences - L'escapade Resort",
   description:
     "Discover North Bali through waterfalls, temples, traditional crafts, sacred blessings and wellness rituals, arranged by the concierge at L'escapade Resort.",
+  alternates: { canonical: "/experiences" },
 };
 
 export default function ExperiencesPage() {
